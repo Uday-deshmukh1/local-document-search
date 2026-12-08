@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="A private searchable shelf for plain-text notes, powered by a local full-text index."
+    />
+    <title>Local Document Search</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <strong>LOCAL TOOLS / 02</strong><span>Free · No account needed</span>
+      </nav>
+      <h1>Find the note you know you saved.</h1>
+      <p>
+        A private searchable shelf for plain-text notes, powered by a local
+        full-text index.
+      </p>
+    </header>
+    <main>
+      <h2>Local Document Search</h2>
+      <div id="notice" role="status" aria-live="polite"></div>
+      <div id="stats" class="stats"></div>
+      <div class="grid">
+        <section class="panel">
+          <h2>Add a document</h2>
+          <form id="document-form">
+            <label for="title">Document title</label
+            ><input
+              id="title"
+              name="title"
+              type="text"
+              maxlength="200"
+              required
+            /><label for="file">Import .txt or .md (optional)</label
+            ><input id="file" type="file" accept=".txt,.md" /><label
+              for="content"
+              >Document text</label
+            ><textarea id="content" name="content" required></textarea
+            ><button type="submit">Save document</button>
+          </form>
+        </section>
+        <section class="panel">
+          <h2>Search your shelf</h2>
+          <form id="search-form">
+            <label for="query">Words to find</label
+            ><input
+              id="query"
+              name="query"
+              type="text"
+              maxlength="300"
+              required
+            /><button type="submit">Search</button>
+          </form>
+          <div id="results"></div>
+          <h2>Saved documents</h2>
+          <div id="list"></div>
+          <section id="reader" hidden>
+            <h2 id="read-title"></h2>
+            <pre id="read-content"></pre>
+          </section>
+        </section>
+      </div>
+      <footer>
+        Runs on your computer. No API keys, subscriptions or remote assets.
+      </footer>
+    </main>
+  </body>
+</html>
