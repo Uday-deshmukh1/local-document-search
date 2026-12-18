@@ -107,7 +107,7 @@ Demonstrate the main workflow, show one failure case, walk through a test, and e
 
 Plain text and Markdown only, up to 200,000 characters per document. No PDF, DOCX, OCR or AI search. Python SQLite must include FTS5. Search matches words rather than arbitrary substrings.
 
-This is a personal, local application. It has no cloud synchronization, accounts, telemetry or paid integrations. Source code deliberately has no explanatory comments; design explanations live in this README.
+This is a personal, local application. It has no cloud synchronization, accounts, telemetry or paid integrations.
 
 ## Troubleshooting
 
@@ -116,6 +116,10 @@ This is a personal, local application. It has no cloud synchronization, accounts
 - Save asks you to refresh: the server restarted; reload to get the new token.
 - Storage unavailable: check disk space and write access to the data folder.
 - Python missing: install Python 3.11+ and restart your terminal.
+
+## Review exercise
+
+Index two short sample documents with overlapping words. Search for a shared term and a term that occurs in only one document, then compare the result ordering. Explain tokenization, ranking, and why lexical search does not understand synonyms automatically.
 
 ## Possible next steps
 
